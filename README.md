@@ -25,7 +25,9 @@
 
 <p><a href="https://github.com/chhari07/closeby"><img src="assets/bento/closeby.png" width="32.9%" alt="CloseBy: your street's shops, online"></a><a href="https://github.com/chhari07/stackforge"><img src="assets/bento/stack-app.png" width="32.9%" alt="Stack: remember what you read"></a><a href="https://github.com/chhari07/ubuntu-mac-kit"><img src="assets/bento/ubuntu-mac-kit.png" width="32.9%" alt="ubuntu-mac-kit: macOS-style desktop on Ubuntu, one command"></a></p>
 
-<p><img src="assets/bento/tech.png" width="49.6%" alt="Stack: TypeScript, Next.js, React, Node, Python, Supabase, Claude API, Capacitor, Tailwind, Figma"><img src="assets/bento/activity.png" width="49.6%" alt="239 contributions this year"></p>
+<a href="https://github.com/chhari07?tab=overview"><img src="assets/bento/activity.svg" width="100%" alt="Real GitHub contribution map for the last 12 months, refreshed daily"></a>
+
+<img src="assets/bento/tech.svg" width="100%" alt="Stack: TypeScript, Next.js, React, Node, Python, Supabase, Claude API, Capacitor, Tailwind, Figma">
 
 <details>
 <summary><b>Full profile: how I work, every project, skills, experience</b></summary>
