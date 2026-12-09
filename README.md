@@ -1,17 +1,34 @@
-<p align="center"><img src="./assets/photo.png" width="200" alt="Portrait of Aman Kumar Chhari, illustrated"/></p>
+<!-- Bento profile: images from ~/Desktop/figma/github-profile-refs (frame 11, export.py). Text profile below is from scripts/build_readme.mjs. -->
 
-<h1 align="center">Aman Kumar Chhari</h1>
-
-<p align="center"><b>Design Engineer · Applied AI</b><br/>I build AI products, then design the brand story that sells them.</p>
+<a href="https://amankumarchhari.vercel.app"><img src="assets/bento/intro.png" width="100%" alt="Aman Kumar Chhari, Design Engineer, Applied AI. I build AI products, then the brand story that sells them."></a>
 
 <p align="center">
-  <a href="https://amankumarchhari.vercel.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/aman-kumar-chhari-9613bb235/">LinkedIn</a> ·
-  <a href="mailto:amankumarchhari@gmail.com">Email</a> ·
-  <a href="https://amankumarchhari.vercel.app/Aman_Kumar_Chhari_Resume_Design_Engineer.pdf">Resume</a>
+  <a href="https://amankumarchhari.vercel.app/"><b>Portfolio</b></a> ·
+  <a href="https://www.linkedin.com/in/aman-kumar-chhari-9613bb235/"><b>LinkedIn</b></a> ·
+  <a href="mailto:amankumarchhari@gmail.com"><b>Email</b></a> ·
+  <a href="https://amankumarchhari.vercel.app/Aman_Kumar_Chhari_Resume_Design_Engineer.pdf"><b>Resume</b></a>
 </p>
 
-<p align="center"><sub>Guna, MP · open to relocate · B.Tech CSE 2026</sub></p>
+<a href="https://github.com/chhari07/scancart-ai-showcase"><img src="assets/bento/scancart.png" width="100%" alt="ScanCart.ai, my flagship product: a trust check for online shopping in India. One Trust Score, real vs fake reviews, seller trust, real price and where to buy."></a>
+
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/mjghlafafolllaoamklojhdgdnlglkch"><b>Add to Chrome</b></a> ·
+  <a href="https://scancart-ai.vercel.app/demo.mp4"><b>▶ Demo (2:43)</b></a> ·
+  <a href="https://amankumarchhari.vercel.app/work/scancart"><b>Case study</b></a> ·
+  <a href="https://scancart-ai.vercel.app"><b>Website</b></a> ·
+  <a href="https://github.com/chhari07/scancart-ai-showcase"><b>Showcase repo</b></a>
+</p>
+
+<img src="assets/bento/stats.png" width="100%" alt="7 checks run in parallel, 20 Chrome installs, 4.0 star Chrome Web Store rating, 7 languages read aloud">
+
+<p><img src="assets/bento/how.png" width="65.8%" alt="How it works: open a product, 7 checks, one score"><a href="https://amankumarchhari.vercel.app/work/scancart"><img src="assets/bento/award.png" width="33.6%" alt="Top 35, Rajasthan AI Builders Pitch-a-Thon 2026, Jaipur"></a></p>
+
+<p><a href="https://github.com/chhari07/closeby"><img src="assets/bento/closeby.png" width="32.9%" alt="CloseBy: your street's shops, online"></a><a href="https://github.com/chhari07/stackforge"><img src="assets/bento/stack-app.png" width="32.9%" alt="Stack: remember what you read"></a><a href="https://github.com/chhari07/ubuntu-mac-kit"><img src="assets/bento/ubuntu-mac-kit.png" width="32.9%" alt="ubuntu-mac-kit: macOS-style desktop on Ubuntu, one command"></a></p>
+
+<p><img src="assets/bento/tech.png" width="49.6%" alt="Stack: TypeScript, Next.js, React, Node, Python, Supabase, Claude API, Capacitor, Tailwind, Figma"><img src="assets/bento/activity.png" width="49.6%" alt="239 contributions this year"></p>
+
+<details>
+<summary><b>Full profile: how I work, every project, skills, experience</b></summary>
 
 > I start from the client's need, ship the full-stack AI tool or app, and then turn it into a brand story people can read in 30 seconds: a case study, a launch poster, a banner and a narrated explainer video. One person, from problem to launch.
 
@@ -242,3 +259,5 @@ curl -fsSL https://github.com/chhari07/ubuntu-widgets/releases/latest/download/i
 ---
 
 <sub>Text generated from the portfolio's content files by <code>node scripts/build_readme.mjs</code>, so it matches <a href="https://amankumarchhari.vercel.app/">amankumarchhari.vercel.app</a>.</sub>
+
+</details>
